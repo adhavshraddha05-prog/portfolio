@@ -1,0 +1,39 @@
+.internship{
+    padding:100px 80px;
+    background:#0f172a;
+    color:white;
+}
+
+.internship h2{
+    text-align:center;
+    color:#38bdf8;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.internship-card{
+    max-width:900px;
+    margin:auto;
+    background:#1e293b;
+    padding:35px;
+    border-radius:15px;
+}
+
+.internship-card h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.internship-card h4{
+    color:#94a3b8;
+    margin-bottom:15px;
+}
+
+.internship-card ul{
+    margin-top:20px;
+    padding-left:20px;
+}
+
+.internship-card li{
+    margin-bottom:12px;
+}
